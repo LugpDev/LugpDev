@@ -1,6 +1,6 @@
 # Hi, I'm Luis
 
-Software developer and Computer Science student at Tecnológico de Monterrey (Mexico). I started coding on my own and I've been building web projects since 2023.
+Software Developer and Computer Science student at Tecnológico de Monterrey (Mexico). I started coding on my own and I've been building web projects since 2023.
 
 ## Featured projects
 
