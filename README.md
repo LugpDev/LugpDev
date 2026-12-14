@@ -13,7 +13,7 @@ IoT system that detects water waste at home (open taps and leaks). I was respons
 
 `Node.js` `TypeScript` `Express` `MySQL` `MQTT` `WebSocket`
 
-### 📚 [VASI](https://vasi.vercel.app) — Finalist, PrepApps 2024
+### 📚 VASI — Finalist, PrepApps 2024
 AI study assistant that generates personalized quizzes and explanations so students can check whether they actually master a topic. I was the only programmer on the team.
 - Full authentication and per-user chat history stored in a database
 - Quiz and explanation generation with the Vercel AI SDK
@@ -26,7 +26,7 @@ My bilingual portfolio (EN/ES), designed in Figma and maintained since 2023. Lig
 
 `Astro` `React` `TypeScript` `Tailwind CSS`
 
-### 🏎️ Pasari RPI — freelance
+### 🏎️ [Pasari RPI](https://pasari-portafolio.netlify.app) — freelance
 Bilingual website for my campus Formula SAE team. I handled the whole project solo, from requirements and design to delivery.
 
 `Astro` `React` `TypeScript` `Tailwind CSS`
